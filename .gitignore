@@ -1,0 +1,11 @@
+*.out
+*.vcd
+*.wlf
+*.log
+work/
+transcript
+.DS_Store
+xcelium.d/
+xrun.*
+cov_work/
+*.shm/
